@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>简历 · Timer</title>
+  <meta name="description" content="嵌入式系统工程师简历，专注 MCU 固件开发、RTOS 与底层驱动。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Timer<span class="logo-c">_</span><span class="logo-cur">█</span></a>
+      <nav class="nav">
+        <a href="index.html"  class="nav-link">首页</a>
+        <a href="tech.html"   class="nav-link">技术</a>
+        <a href="resume.html" class="nav-link">简历</a>
+        <a href="about.html"  class="nav-link">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container resume-wrap">
+
+      <!-- ── SIDEBAR ── -->
+      <aside class="resume-side">
+        <div class="rs-avatar">🔌</div>
+        <div class="rs-name">Timer</div>
+        <div class="rs-role">// 嵌入式系统工程师</div>
+
+        <!-- 联系方式 -->
+        <div class="rs-block">
+          <div class="rs-blabel">联系方式</div>
+          <div class="rs-contact-item">📧&nbsp;<a href="mailto:timer@example.com">timer@example.com</a></div>
+          <div class="rs-contact-item">🐙&nbsp;<a href="https://github.com" target="_blank">github.com/timer</a></div>
+          <div class="rs-contact-item">📍&nbsp;中国 · 某城市</div>
+        </div>
+
+        <!-- 核心技能 -->
+        <div class="rs-block">
+          <div class="rs-blabel">核心技能</div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-name-r"><span>C / C++</span><span>95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-level="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-r"><span>STM32 / HAL</span><span>92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-level="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-r"><span>FreeRTOS</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-level="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-r"><span>Linux 驱动</span><span>78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-level="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-r"><span>Python</span><span>72%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-level="72"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name-r"><span>PCB 设计</span><span>65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 开发工具 -->
+        <div class="rs-block">
+          <div class="rs-blabel">开发工具</div>
+          <div class="chip-wrap">
+            <span class="chip">Keil MDK</span>
+            <span class="chip">IAR</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">CMake</span>
+            <span class="chip">GDB</span>
+            <span class="chip">JLINK</span>
+            <span class="chip">OpenOCD</span>
+            <span class="chip">Git</span>
+          </div>
+        </div>
+
+        <!-- 测试仪器 -->
+        <div class="rs-block">
+          <div class="rs-blabel">测试仪器</div>
+          <div class="chip-wrap">
+            <span class="chip">示波器</span>
+            <span class="chip">逻辑分析仪</span>
+            <span class="chip">万用表</span>
+            <span class="chip">KiCad</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ── MAIN CONTENT ── -->
+      <div class="resume-main">
+
+        <!-- 个人简介 -->
+        <div class="rs-section reveal">
+          <div class="rs-sec-label">个人简介</div>
+          <p style="font-size:0.88rem;color:var(--t2);line-height:1.85">
+            具有 5 年以上嵌入式系统开发经验，专注于 ARM Cortex-M 系列 MCU 的固件研发。
+            熟悉从需求分析、硬件原理图评审、底层驱动开发到系统集成测试的完整流程。
+            在实时系统设计、低功耗优化和通信协议栈实现方面积累了丰富的实战经验。
+            热爱开源，持续在 GitHub 维护多个嵌入式工具库。
+          </p>
+        </div>
+
+        <!-- 技术栈全览 -->
+        <div class="rs-section reveal">
+          <div class="rs-sec-label">技术栈</div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div>
+              <div style="font-family:var(--mono);font-size:0.72rem;color:var(--t3);margin-bottom:7px">MCU &amp; 处理器</div>
+              <div class="chip-wrap">
+                <span class="chip" style="color:var(--accent);background:var(--accent-d);border-color:var(--accent-b)">STM32 F/G/H/L 系列</span>
+                <span class="chip" style="color:var(--accent);background:var(--accent-d);border-color:var(--accent-b)">ESP32 / ESP8266</span>
+                <span class="chip">ARM Cortex-M0/M3/M4/M7</span>
+                <span class="chip">nRF52840</span>
+                <span class="chip">GD32</span>
+              </div>
+            </div>
+            <div>
+              <div style="font-family:var(--mono);font-size:0.72rem;color:var(--t3);margin-bottom:7px">通信协议</div>
+              <div class="chip-wrap">
+                <span class="chip" style="color:var(--accent);background:var(--accent-d);border-color:var(--accent-b)">CAN / CAN FD</span>
+                <span class="chip" style="color:var(--accent);background:var(--accent-d);border-color:var(--accent-b)">Modbus RTU/TCP</span>
+                <span class="chip">SPI · I2C · UART</span>
+                <span class="chip">USB CDC/HID</span>
+                <span class="chip">Ethernet / MQTT</span>
+                <span class="chip">BLE 5.0</span>
+              </div>
+            </div>
+            <div>
+              <div style="font-family:var(--mono);font-size:0.72rem;color:var(--t3);margin-bottom:7px">OS &amp; 框架</div>
+              <div class="chip-wrap">
+                <span class="chip" style="color:var(--accent);background:var(--accent-d);border-color:var(--accent-b)">FreeRTOS</span>
+                <span class="chip">RT-Thread</span>
+                <span class="chip">Linux 4.x / 5.x</span>
+                <span class="chip">裸机开发</span>
+                <span class="chip">lwIP</span>
+                <span class="chip">FATFS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 工作经历 -->
+        <div class="rs-section reveal">
+          <div class="rs-sec-label">工作经历</div>
+
+          <div class="rs-entry">
+            <div class="rs-ehead">
+              <div class="rs-etitle">高级嵌入式工程师</div>
+              <div class="rs-eperiod">2022.06 — 至今</div>
+            </div>
+            <div class="rs-eorg">某科技有限公司 · 嵌入式研发部</div>
+            <div class="rs-edesc">
+              <ul>
+                <li>负责工业控制器核心固件研发，基于 STM32H7 + FreeRTOS，管理 12 路 CAN 节点实时通信，系统响应延迟控制在 1ms 以内。</li>
+                <li>设计并实现 OTA 远程升级方案，支持断电续传与完整性校验，现场升级成功率 99.8%。</li>
+                <li>主导低功耗优化项目，通过 Stop2 模式与外设动态管理，将设备待机电流从 2.3mA 降至 180μA。</li>
+                <li>建立部门嵌入式开发规范与代码审查流程，显著降低现场问题发生率。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="rs-entry">
+            <div class="rs-ehead">
+              <div class="rs-etitle">嵌入式软件工程师</div>
+              <div class="rs-eperiod">2020.07 — 2022.05</div>
+            </div>
+            <div class="rs-eorg">某电子科技公司 · 固件开发组</div>
+            <div class="rs-edesc">
+              <ul>
+                <li>开发基于 ESP32 的 IoT 网关固件，集成 Wi-Fi/BLE 双模通信，对接 MQTT broker，支持 200+ 设备并发接入。</li>
+                <li>实现自定义 Modbus RTU Slave 协议栈，适配多种传感器接入，降低主机轮询延迟 40%。</li>
+                <li>参与 PCB 硬件调试，使用示波器与逻辑分析仪定位信号完整性问题，推动 3 款产品量产落地。</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 教育背景 -->
+        <div class="rs-section reveal">
+          <div class="rs-sec-label">教育背景</div>
+          <div class="rs-entry">
+            <div class="rs-ehead">
+              <div class="rs-etitle">电子信息工程 · 学士</div>
+              <div class="rs-eperiod">2016 — 2020</div>
+            </div>
+            <div class="rs-eorg">某大学 · 电子信息学院</div>
+            <div class="rs-edesc" style="font-size:0.82rem;color:var(--t2)">
+              主修方向：嵌入式系统与 SoC 设计<br>
+              毕业设计：基于 STM32 的多轴运动控制器设计与实现，获优秀毕业设计。
+            </div>
+          </div>
+        </div>
+
+        <!-- 开源与项目 -->
+        <div class="rs-section reveal">
+          <div class="rs-sec-label">开源贡献</div>
+          <div class="rs-entry">
+            <div class="rs-ehead">
+              <div class="rs-etitle">rtos-template</div>
+              <div class="rs-eperiod">★ 340</div>
+            </div>
+            <div class="rs-eorg">github.com/timer/rtos-template</div>
+            <div class="rs-edesc">基于 FreeRTOS 的 STM32 工程模板，被多个开源社区推荐，累计被 Fork 120+ 次。</div>
+          </div>
+          <div class="rs-entry">
+            <div class="rs-ehead">
+              <div class="rs-etitle">protocol-parser</div>
+              <div class="rs-eperiod">★ 180</div>
+            </div>
+            <div class="rs-eorg">github.com/timer/protocol-parser</div>
+            <div class="rs-edesc">零动态内存的嵌入式协议解析库，已在 3 家公司的量产产品中落地使用。</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-l">© 2024 Timer · 嵌入式工程师</div>
+      <div class="footer-r">
+        <a href="https://github.com" class="flink" target="_blank">GitHub</a>
+        <span style="color:var(--b)">·</span>
+        <a href="about.html" class="flink">联系</a>
+        <span style="color:var(--b)">·</span>
+        <a href="life.html" class="secret-lnk" title="">◈</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

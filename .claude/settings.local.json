@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(git -C \"D:/Projects/TimerWeb\" config user.name)",
+      "Bash(git -C \"D:/Projects/TimerWeb\" config user.email)"
+    ]
+  }
+}

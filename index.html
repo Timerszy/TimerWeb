@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer · 嵌入式工程师</title>
+  <meta name="description" content="嵌入式系统工程师，专注 MCU 固件开发、实时系统与底层驱动。技术分享与开源项目。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Timer<span class="logo-c">_</span><span class="logo-cur">█</span></a>
+      <nav class="nav">
+        <a href="index.html"  class="nav-link">首页</a>
+        <a href="tech.html"   class="nav-link">技术</a>
+        <a href="resume.html" class="nav-link">简历</a>
+        <a href="about.html"  class="nav-link">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <!-- Terminal -->
+        <div class="terminal reveal">
+          <div class="term-bar">
+            <span class="term-dot" style="background:#ff5f57"></span>
+            <span class="term-dot" style="background:#ffbd2e"></span>
+            <span class="term-dot" style="background:#28ca41"></span>
+            <span class="term-label">timer@embedded:~</span>
+          </div>
+          <div class="term-body">
+            <div class="t-line"><span class="t-prompt">❯</span>&nbsp;<span class="t-cmd">whoami</span></div>
+            <div class="t-out">
+              <div class="t-name">Timer&nbsp;<span class="t-cmt">// 嵌入式系统工程师</span></div>
+              <div class="t-sub">专注底层 · 热爱硬件与软件的边界</div>
+            </div>
+
+            <div class="t-line"><span class="t-prompt">❯</span>&nbsp;<span class="t-cmd">cat ./expertise</span></div>
+            <div class="t-tags">
+              <span class="t-tag">STM32</span>
+              <span class="t-tag">ESP32</span>
+              <span class="t-tag">FreeRTOS</span>
+              <span class="t-tag">ARM Cortex-M</span>
+              <span class="t-tag">C / C++</span>
+              <span class="t-tag">SPI · I2C · CAN</span>
+            </div>
+
+            <div class="t-line"><span class="t-prompt">❯</span>&nbsp;<span class="t-cmd">ls ./open-source</span></div>
+            <div class="t-out" style="color:var(--accent)">20+ repos &nbsp;·&nbsp; 持续迭代中</div>
+
+            <div class="t-line" style="margin-top:4px">
+              <span class="t-prompt">❯</span>&nbsp;<span class="t-cur">█</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right content -->
+        <div class="hero-content">
+          <div class="hero-eye">Embedded Systems Engineer</div>
+          <h1 class="hero-h1">用代码<br><span class="hl">控制</span>真实的世界</h1>
+          <p class="hero-desc">
+            深耕嵌入式系统开发，从裸机驱动到 RTOS 应用，
+            从通信协议到系统优化。这里记录技术探索，分享开源作品，
+            偶尔也留下一些日常痕迹。
+          </p>
+          <div class="hero-btns">
+            <a href="tech.html"   class="btn btn-a">技术分享 →</a>
+            <a href="resume.html" class="btn btn-g">查看简历</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── STATS ── -->
+    <div class="stats-bar">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-n">5+</div>
+            <div class="stat-l">年嵌入式开发</div>
+          </div>
+          <div class="stat">
+            <div class="stat-n">20+</div>
+            <div class="stat-l">开源项目</div>
+          </div>
+          <div class="stat">
+            <div class="stat-n">10+</div>
+            <div class="stat-l">技术文章</div>
+          </div>
+          <div class="stat">
+            <div class="stat-n">∞</div>
+            <div class="stat-l">对硬件的热情</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── RECENT TECH ── -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-label">01 · 最近分享</div>
+            <div class="sec-title">技术文章 &amp; 笔记</div>
+          </div>
+          <a href="tech.html" class="sec-more">全部 →</a>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card-meta">STM32 &nbsp;·&nbsp; 2024-03</div>
+            <div class="card-title">STM32 DMA 传输深度解析：从原理到实战</div>
+            <div class="card-desc">详解 DMA 控制器工作原理，覆盖内存到外设、循环模式等多种场景配置，附完整代码与波形分析。</div>
+            <div class="card-tags">
+              <span class="tag a">DMA</span>
+              <span class="tag">HAL</span>
+              <span class="tag">C</span>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-meta">FreeRTOS &nbsp;·&nbsp; 2024-02</div>
+            <div class="card-title">FreeRTOS 任务优先级与死锁预防实战</div>
+            <div class="card-desc">通过实际案例剖析优先级反转问题，介绍互斥锁与优先级继承机制的正确使用姿势，附调试技巧。</div>
+            <div class="card-tags">
+              <span class="tag a">RTOS</span>
+              <span class="tag">Mutex</span>
+              <span class="tag">调试</span>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-meta">通信协议 &nbsp;·&nbsp; 2024-01</div>
+            <div class="card-title">CAN 总线完全指南：从物理层到应用层</div>
+            <div class="card-desc">系统梳理 CAN 协议帧格式、仲裁机制与过滤器配置，以及在 STM32 上的完整驱动实现方案。</div>
+            <div class="card-tags">
+              <span class="tag a">CAN</span>
+              <span class="tag">协议栈</span>
+              <span class="tag">汽车电子</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── OPEN SOURCE ── -->
+    <section class="section">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-label">02 · 开源项目</div>
+            <div class="sec-title">正在维护的仓库</div>
+          </div>
+          <a href="tech.html#projects" class="sec-more">全部 →</a>
+        </div>
+        <div class="grid-2">
+          <div class="pcard reveal">
+            <div class="pcard-cover pc1">
+              <div class="pcard-icon">⚡</div>
+            </div>
+            <div class="pcard-body">
+              <div class="pcard-name">rtos-template</div>
+              <div class="pcard-desc">基于 FreeRTOS 的 STM32 项目模板，内置任务管理、环形日志、OTA 升级框架，开箱即用。</div>
+              <div class="pcard-foot">
+                <div class="pcard-lang">C</div>
+                <div class="pcard-stars">★ 340</div>
+              </div>
+            </div>
+          </div>
+          <div class="pcard reveal">
+            <div class="pcard-cover pc2">
+              <div class="pcard-icon">📡</div>
+            </div>
+            <div class="pcard-body">
+              <div class="pcard-name">protocol-parser</div>
+              <div class="pcard-desc">轻量级嵌入式通信协议解析库，零动态分配，支持自定义帧格式，适配裸机与 RTOS。</div>
+              <div class="pcard-foot">
+                <div class="pcard-lang">C</div>
+                <div class="pcard-stars">★ 180</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-l">© 2024 Timer · 嵌入式工程师</div>
+      <div class="footer-r">
+        <a href="https://github.com" class="flink" target="_blank">GitHub</a>
+        <span style="color:var(--b)">·</span>
+        <a href="about.html" class="flink">联系</a>
+        <span style="color:var(--b)">·</span>
+        <a href="life.html" class="secret-lnk" title="">◈</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

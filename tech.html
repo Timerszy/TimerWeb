@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>技术分享 · Timer</title>
+  <meta name="description" content="嵌入式开发技术文章、踩坑笔记与开源项目。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Timer<span class="logo-c">_</span><span class="logo-cur">█</span></a>
+      <nav class="nav">
+        <a href="index.html"  class="nav-link">首页</a>
+        <a href="tech.html"   class="nav-link">技术</a>
+        <a href="resume.html" class="nav-link">简历</a>
+        <a href="about.html"  class="nav-link">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── PAGE HERO ── -->
+    <div class="container">
+      <div class="page-hero">
+        <div class="page-eye">Tech &amp; Open Source</div>
+        <h1 class="page-h1">技术分享</h1>
+        <p class="page-desc">嵌入式开发笔记 · 踩坑记录 · 开源项目<br>所有内容来自真实项目的实战经验。</p>
+      </div>
+    </div>
+
+    <!-- ── ARTICLES ── -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+
+        <div class="hr">文章 &amp; 笔记</div>
+
+        <!-- Filter -->
+        <div class="filter-row">
+          <button class="f-btn on" data-cat="all">全部</button>
+          <button class="f-btn" data-cat="stm32">STM32</button>
+          <button class="f-btn" data-cat="rtos">FreeRTOS</button>
+          <button class="f-btn" data-cat="proto">通信协议</button>
+          <button class="f-btn" data-cat="tools">工具链</button>
+          <button class="f-btn" data-cat="linux">Linux</button>
+        </div>
+
+        <!-- Article list -->
+        <div class="article-list">
+
+          <div class="acard reveal" data-cat="stm32">
+            <div class="acard-num">01</div>
+            <div class="acard-body">
+              <div class="acard-title">STM32 DMA 传输深度解析：从原理到实战</div>
+              <div class="acard-desc">详解 DMA 控制器工作原理，覆盖 M2P、P2M、M2M 三种传输模式，循环模式与双缓冲配置，附完整代码与逻辑分析仪波形。</div>
+              <div class="acard-meta">
+                <span class="tag a">STM32</span>
+                <span class="tag">DMA</span>
+                <span class="tag">HAL</span>
+                <span style="margin-left:auto">2024-03-15</span>
+              </div>
+            </div>
+            <div class="acard-arrow">→</div>
+          </div>
+
+          <div class="acard reveal" data-cat="rtos">
+            <div class="acard-num">02</div>
+            <div class="acard-body">
+              <div class="acard-title">FreeRTOS 任务优先级与死锁预防实战</div>
+              <div class="acard-desc">通过实际项目案例分析优先级反转问题，介绍互斥锁与优先级继承机制，给出常见死锁场景的检测与规避方案。</div>
+              <div class="acard-meta">
+                <span class="tag a">FreeRTOS</span>
+                <span class="tag">Mutex</span>
+                <span class="tag">调试</span>
+                <span style="margin-left:auto">2024-02-28</span>
+              </div>
+            </div>
+            <div class="acard-arrow">→</div>
+          </div>
+
+          <div class="acard reveal" data-cat="proto">
+            <div class="acard-num">03</div>
+            <div class="acard-body">
+              <div class="acard-title">CAN 总线完全指南：从物理层到应用层</div>
+              <div class="acard-desc">系统梳理 CAN 2.0A/B 协议帧格式、仲裁机制、过滤器配置，以及在 STM32 bxCAN 外设上的完整驱动实现，含错误处理机制。</div>
+              <div class="acard-meta">
+                <span class="tag a">CAN</span>
+                <span class="tag">STM32</span>
+                <span class="tag">汽车电子</span>
+                <span style="margin-left:auto">2024-01-20</span>
+              </div>
+            </div>
+            <div class="acard-arrow">→</div>
+          </div>
+
+          <div class="acard reveal" data-cat="tools">
+            <div class="acard-num">04</div>
+            <div class="acard-body">
+              <div class="acard-title">用 VS Code + OpenOCD 搭建嵌入式调试环境</div>
+              <div class="acard-desc">告别 Keil，全程 VS Code + CMake + OpenOCD + GDB 工作流配置指南，支持 STM32 断点调试、RTOS 任务查看，含 launch.json 配置模板。</div>
+              <div class="acard-meta">
+                <span class="tag a">VS Code</span>
+                <span class="tag">OpenOCD</span>
+                <span class="tag">CMake</span>
+                <span style="margin-left:auto">2023-12-10</span>
+              </div>
+            </div>
+            <div class="acard-arrow">→</div>
+          </div>
+
+          <div class="acard reveal" data-cat="stm32">
+            <div class="acard-num">05</div>
+            <div class="acard-body">
+              <div class="acard-title">STM32 低功耗模式全解：Stop / Standby / Shutdown</div>
+              <div class="acard-desc">详细对比三种低功耗模式的电流消耗、唤醒延迟与外设保持状态，给出 IoT 设备电池续航优化的完整策略。</div>
+              <div class="acard-meta">
+                <span class="tag a">STM32</span>
+                <span class="tag">低功耗</span>
+                <span class="tag">IoT</span>
+                <span style="margin-left:auto">2023-11-05</span>
+              </div>
+            </div>
+            <div class="acard-arrow">→</div>
+          </div>
+
+          <div class="acard reveal" data-cat="proto">
+            <div class="acard-num">06</div>
+            <div class="acard-body">
+              <div class="acard-title">Modbus RTU 协议实现：从零写一个嵌入式 Slave</div>
+              <div class="acard-desc">手撸 Modbus RTU Slave 实现，覆盖 CRC16 校验、功能码 03/06/16 解析、异常响应机制，代码量不到 500 行，适配任意 UART 外设。</div>
+              <div class="acard-meta">
+                <span class="tag a">Modbus</span>
+                <span class="tag">UART</span>
+                <span class="tag">工业协议</span>
+                <span style="margin-left:auto">2023-10-18</span>
+              </div>
+            </div>
+            <div class="acard-arrow">→</div>
+          </div>
+
+          <div class="acard reveal" data-cat="linux">
+            <div class="acard-num">07</div>
+            <div class="acard-body">
+              <div class="acard-title">Linux 设备树入门：从概念到实际驱动开发</div>
+              <div class="acard-desc">从 DTS 语法基础到 platform_driver 匹配机制，结合 GPIO 和 I2C 驱动实例，理解设备树如何描述硬件拓扑。</div>
+              <div class="acard-meta">
+                <span class="tag a">Linux</span>
+                <span class="tag">设备树</span>
+                <span class="tag">驱动</span>
+                <span style="margin-left:auto">2023-09-02</span>
+              </div>
+            </div>
+            <div class="acard-arrow">→</div>
+          </div>
+
+          <div class="acard reveal" data-cat="rtos">
+            <div class="acard-num">08</div>
+            <div class="acard-body">
+              <div class="acard-title">FreeRTOS 内存管理：heap_4 vs heap_5 深度对比</div>
+              <div class="acard-desc">分析五种 heap 方案的适用场景与碎片化特性，重点讲解 heap_5 如何管理非连续内存区域，给出嵌入式项目的选择建议。</div>
+              <div class="acard-meta">
+                <span class="tag a">FreeRTOS</span>
+                <span class="tag">内存管理</span>
+                <span style="margin-left:auto">2023-08-14</span>
+              </div>
+            </div>
+            <div class="acard-arrow">→</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── OPEN SOURCE ── -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="hr">开源项目</div>
+        <div class="grid-2">
+
+          <div class="pcard reveal">
+            <div class="pcard-cover pc1">
+              <div class="pcard-icon">⚡</div>
+            </div>
+            <div class="pcard-body">
+              <div class="pcard-name">rtos-template</div>
+              <div class="pcard-desc">基于 FreeRTOS 的 STM32 工程模板，内置分层任务架构、环形日志系统、Ymodem OTA 升级、Watchdog 看门狗框架。支持 STM32F4/G0/H7 系列。</div>
+              <div class="pcard-foot">
+                <div class="pcard-lang">C &nbsp;·&nbsp; STM32</div>
+                <div class="pcard-stars">★ 340</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pcard reveal">
+            <div class="pcard-cover pc2">
+              <div class="pcard-icon">📡</div>
+            </div>
+            <div class="pcard-body">
+              <div class="pcard-name">protocol-parser</div>
+              <div class="pcard-desc">轻量级嵌入式通信协议解析框架，零动态内存分配，纯 C99，支持自定义帧头/长度/校验字段，同时适配裸机 UART 与 FreeRTOS 队列。</div>
+              <div class="pcard-foot">
+                <div class="pcard-lang">C &nbsp;·&nbsp; 裸机 / RTOS</div>
+                <div class="pcard-stars">★ 180</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pcard reveal">
+            <div class="pcard-cover pc3">
+              <div class="pcard-icon">🔧</div>
+            </div>
+            <div class="pcard-body">
+              <div class="pcard-name">embedded-toolkit</div>
+              <div class="pcard-desc">嵌入式开发常用工具集合：环形缓冲区、软件定时器、事件标志组、状态机框架、简易命令行 shell。每个模块独立可裁剪。</div>
+              <div class="pcard-foot">
+                <div class="pcard-lang">C &nbsp;·&nbsp; 通用</div>
+                <div class="pcard-stars">★ 95</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pcard reveal">
+            <div class="pcard-cover pc4">
+              <div class="pcard-icon">🛠️</div>
+            </div>
+            <div class="pcard-body">
+              <div class="pcard-name">stm32-cmake-template</div>
+              <div class="pcard-desc">现代化 STM32 CMake 工程模板，集成 arm-none-eabi-gcc、OpenOCD、VS Code 调试配置，摆脱 IDE 依赖，支持 CI/CD 自动化构建。</div>
+              <div class="pcard-foot">
+                <div class="pcard-lang">CMake &nbsp;·&nbsp; C</div>
+                <div class="pcard-stars">★ 72</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-l">© 2024 Timer · 嵌入式工程师</div>
+      <div class="footer-r">
+        <a href="https://github.com" class="flink" target="_blank">GitHub</a>
+        <span style="color:var(--b)">·</span>
+        <a href="about.html" class="flink">联系</a>
+        <span style="color:var(--b)">·</span>
+        <a href="life.html" class="secret-lnk" title="">◈</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

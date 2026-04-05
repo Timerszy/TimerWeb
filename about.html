@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 · Timer</title>
+  <meta name="description" content="关于 Timer — 嵌入式系统工程师，热爱底层技术与开源。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Timer<span class="logo-c">_</span><span class="logo-cur">█</span></a>
+      <nav class="nav">
+        <a href="index.html"  class="nav-link">首页</a>
+        <a href="tech.html"   class="nav-link">技术</a>
+        <a href="resume.html" class="nav-link">简历</a>
+        <a href="about.html"  class="nav-link">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container about-wrap">
+
+      <!-- ── SIDE ── -->
+      <aside class="about-side">
+        <div class="about-avatar">🔌</div>
+        <h2 class="about-h2">Timer</h2>
+        <div class="about-sub">// 嵌入式系统工程师</div>
+        <div class="about-tags">
+          <span class="tag a">MCU</span>
+          <span class="tag a">RTOS</span>
+          <span class="tag a">C</span>
+          <span class="tag">底层开发</span>
+          <span class="tag">开源</span>
+        </div>
+      </aside>
+
+      <!-- ── MAIN ── -->
+      <div class="about-main">
+
+        <div class="reveal">
+          <h1 class="about-h1">在硬件与软件的<span>边界</span>探索</h1>
+        </div>
+
+        <div class="about-intro reveal">
+          <p>
+            我是 Timer，一名嵌入式系统工程师。从大学第一次点亮 LED 开始，就对"代码直接控制电流"这件事着了迷。
+            这种迷恋驱使我在嵌入式领域不断钻研——MCU 固件、实时系统、底层驱动，以及硬件与软件之间那道迷人的边界地带。
+          </p>
+          <p>
+            我相信好的嵌入式代码应该像好的电路设计一样：简洁、可靠、在极度有限的资源下做到最多的事。
+            比起堆砌功能，我更享受把一件事做到极致——让系统在 1ms 内响应，让待机电流降到 100μA 以下，
+            让协议解析在栈上完成不触碰 heap。
+          </p>
+          <p>
+            工作之外，我喜欢把经验整理成文章和开源项目，一方面是输出倒逼学习，
+            另一方面也希望那些曾经让我卡住一整天的问题，能被后来者五分钟搞定。
+            这个网站就是这些内容的家。
+          </p>
+        </div>
+
+        <!-- 专业领域 -->
+        <div class="reveal">
+          <div class="sec-label" style="margin-bottom:16px">专业领域</div>
+          <div class="field-grid">
+            <div class="field-card">
+              <div class="field-icon">⚙️</div>
+              <div class="field-name">MCU 固件开发</div>
+              <div class="field-desc">STM32 / ESP32 / GD32 全系列，从 HAL 库到寄存器操作，熟悉启动流程与链接脚本。</div>
+            </div>
+            <div class="field-card">
+              <div class="field-icon">⏱️</div>
+              <div class="field-name">实时系统设计</div>
+              <div class="field-desc">FreeRTOS / RT-Thread，任务调度、IPC 机制、内存管理、死锁预防与时序分析。</div>
+            </div>
+            <div class="field-card">
+              <div class="field-icon">📡</div>
+              <div class="field-name">通信协议栈</div>
+              <div class="field-desc">CAN / Modbus / SPI / I2C / USB / MQTT，从物理层到应用层协议的完整实现经验。</div>
+            </div>
+            <div class="field-card">
+              <div class="field-icon">🔋</div>
+              <div class="field-name">低功耗优化</div>
+              <div class="field-desc">Stop / Standby 模式、外设时钟门控、动态电压调频，IoT 设备电池寿命优化。</div>
+            </div>
+            <div class="field-card">
+              <div class="field-icon">🐧</div>
+              <div class="field-name">Linux 嵌入式</div>
+              <div class="field-desc">设备树、platform_driver 框架、字符设备驱动、Buildroot 定制与系统裁剪。</div>
+            </div>
+            <div class="field-card">
+              <div class="field-icon">🔍</div>
+              <div class="field-name">调试与测试</div>
+              <div class="field-desc">JLINK / OpenOCD / GDB，示波器与逻辑分析仪信号追踪，单元测试与硬件在环测试。</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 联系 -->
+        <div class="reveal" id="contact">
+          <div class="sec-label" style="margin-bottom:16px">联系我</div>
+          <p style="font-size:0.85rem;color:var(--t2);margin-bottom:16px;line-height:1.75">
+            有技术问题、合作想法或只是想聊聊嵌入式，都可以找我。通常 24 小时内回复。
+          </p>
+          <div class="contact-row">
+            <a href="mailto:timer@example.com" class="clink">📧 &nbsp;timer@example.com</a>
+            <a href="https://github.com" class="clink" target="_blank">🐙 &nbsp;github.com/timer</a>
+            <a href="#" class="clink">💬 &nbsp;微信</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-l">© 2024 Timer · 嵌入式工程师</div>
+      <div class="footer-r">
+        <a href="https://github.com" class="flink" target="_blank">GitHub</a>
+        <span style="color:var(--b)">·</span>
+        <a href="about.html" class="flink">联系</a>
+        <span style="color:var(--b)">·</span>
+        <a href="life.html" class="secret-lnk" title="">◈</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

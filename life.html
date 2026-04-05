@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日常 · Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="life-page">
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Timer<span class="logo-c">_</span><span class="logo-cur">█</span></a>
+      <nav class="nav">
+        <a href="index.html"  class="nav-link">首页</a>
+        <a href="tech.html"   class="nav-link">技术</a>
+        <a href="resume.html" class="nav-link">简历</a>
+        <a href="about.html"  class="nav-link">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <div class="container life-hero">
+      <div class="life-badge">私密空间</div>
+      <h1 class="life-h1">日常<span>碎片</span></h1>
+      <p class="life-desc">
+        这里不关技术，只关生活。<br>
+        工作之外的想法、发现和随手记录的瞬间。
+      </p>
+    </div>
+
+    <!-- ── ENTRIES ── -->
+    <div class="container entry-list">
+
+      <div class="entry">
+        <div class="entry-date">
+          <span class="entry-year">2024</span>
+          03-22 &nbsp;Fri
+        </div>
+        <div class="entry-body">
+          <div class="entry-title">买了一台二手示波器，拆开看了看</div>
+          <div class="entry-text">
+            <p>
+              闲鱼上淘了台 Rigol DS1054Z，卖家说偶尔花屏，到手发现是电源滤波电容鼓包。
+              换了两颗 1000μF/16V 的电解电容，开机完全正常，顺手把探头补偿也校准了一遍。
+              修东西真的有一种很难言说的满足感，尤其是判断正确、下手精准、问题消失的那一刻。
+            </p>
+            <p>
+              顺手用它测了一下家里 USB 充电头的纹波，某宝十块钱的杂牌充电头，纹波足足有 300mV。
+              难怪插手机会有电流声。
+            </p>
+          </div>
+          <div class="entry-mood">心情 · 满足 · 动手的快乐</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">
+          <span class="entry-year">2024</span>
+          03-10 &nbsp;Sun
+        </div>
+        <div class="entry-body">
+          <div class="entry-title">周末去了一趟电子市场，没忍住</div>
+          <div class="entry-text">
+            <p>
+              原本只是去配几颗 AMS1117，结果出来的时候多了一堆 MOSFET、一卷 0.3mm 漆包线，
+              还有一块 ESP32-S3 最小系统板——明明已经有三块了。
+            </p>
+            <p>
+              电子市场的气味是独特的，电烙铁烟气、助焊剂、塑料和金属混在一起。
+              每次去都有一种"世界上所有的东西都能在这里找到"的错觉。
+              大概这是我最接近"逛街"状态的时刻了。
+            </p>
+          </div>
+          <div class="entry-mood">心情 · 愉快 · 又败家了</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">
+          <span class="entry-year">2024</span>
+          02-28 &nbsp;Wed
+        </div>
+        <div class="entry-body">
+          <div class="entry-title">深夜 debug 的奇妙体验</div>
+          <div class="entry-text">
+            <p>
+              昨晚十一点半，生产测试忽然反馈某台设备 CAN 通信偶发丢帧。
+              本以为是软件 bug，结果查了两小时发现是 PCB 走线问题——CAN_H 和 CAN_L 差分对
+              在某处打孔换层导致阻抗不连续，高温环境下更明显。
+            </p>
+            <p>
+              找到问题的那一刻是凌晨一点。泡了一碗泡面，感觉格外香。
+              有时候觉得，"找到问题根因"比"解决问题"还要快乐。
+              前者靠推理和直觉，后者只是执行。
+            </p>
+          </div>
+          <div class="entry-mood">心情 · 疲惫但满足 · 吃泡面的快乐</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">
+          <span class="entry-year">2024</span>
+          02-14 &nbsp;Wed
+        </div>
+        <div class="entry-body">
+          <div class="entry-title">今天情人节，我在给 FreeRTOS 写单元测试</div>
+          <div class="entry-text">
+            <p>
+              没什么特别想说的。写完了一个状态机的测试用例，覆盖率到了 87%，
+              感觉挺好的。下班路上便利店买了一颗草莓大福，算是庆祝一下。
+            </p>
+            <p>
+              有时候想，如果有人问我"做什么让你有幸福感"，我可能会说：
+              测试全绿、波形对齐、示波器上看到干净的方波——大概就是这些。
+            </p>
+          </div>
+          <div class="entry-mood">心情 · 平静 · 草莓大福很好吃</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">
+          <span class="entry-year">2024</span>
+          01-20 &nbsp;Sat
+        </div>
+        <div class="entry-body">
+          <div class="entry-title">整理了一下书桌，发现了三年前的笔记本</div>
+          <div class="entry-text">
+            <p>
+              里面是刚开始学嵌入式时候手写的 SPI 时序图和 I2C ACK 机制。字迹歪歪扭扭，
+              还有一处划了很多道的修改痕迹——大概是哪个地方想错了。
+            </p>
+            <p>
+              翻到那些页面有一种很奇妙的感觉。那时候觉得特别难的东西，
+              现在闭着眼睛都能说出来。不知道三年后再回头看今天觉得难的东西，会是同样的感受吗。
+            </p>
+          </div>
+          <div class="entry-mood">心情 · 感慨 · 时间真的会把困难变成习惯</div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">
+          <span class="entry-year">2023</span>
+          12-31 &nbsp;Sun
+        </div>
+        <div class="entry-body">
+          <div class="entry-title">2023 最后一天，在写这个网站的第一行代码</div>
+          <div class="entry-text">
+            <p>
+              决定把自己的东西都整理到一个地方来——技术文章、开源项目、简历，还有这个
+              连自己都觉得有点奇怪的"秘密通道"。
+            </p>
+            <p>
+              写这些记录没有什么目的，也不准备给谁看。可能只是想留一个地方，
+              放下工程师身份之外，那个更普通的自己。
+            </p>
+            <p>
+              新年快乐，Timer。
+            </p>
+          </div>
+          <div class="entry-mood">心情 · 平静 · 期待</div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-l" style="color:var(--amber);opacity:0.6">◈ &nbsp;私密空间</div>
+      <div class="footer-r">
+        <a href="index.html" class="flink" style="color:var(--amber);opacity:0.7">← 回到首页</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
